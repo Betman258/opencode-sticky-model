@@ -1,0 +1,35 @@
+{
+  "name": "opencode-sticky-model",
+  "version": "0.1.0",
+  "description": "Keep your model and reasoning variant when switching agents in the OpenCode terminal UI.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    "./tui": "./tui.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "tui",
+    "model",
+    "agent"
+  ],
+  "files": [
+    "tui.js",
+    "memory-switch.js"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Betman258/opencode-sticky-model.git"
+  },
+  "homepage": "https://github.com/Betman258/opencode-sticky-model#readme",
+  "bugs": {
+    "url": "https://github.com/Betman258/opencode-sticky-model/issues"
+  }
+}
